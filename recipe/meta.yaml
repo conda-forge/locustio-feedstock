@@ -1,5 +1,5 @@
 {% set name = "locustio" %}
-{% set version = "1.5.3" %}
+{% set version = "2.48.0" %}
 
 
 package:
@@ -9,7 +9,7 @@ package:
 source:
   fn: locustio-{{ version }}.tar.gz
   url: https://github.com/locustio/locust/archive/{{ version }}.tar.gz
-  sha256: 5e313951bb814741ff86742abc0b6e449956279defcbf7884d4cf3629d7ff2c9
+  sha256: 0f0c091b681e7e08c3f60605049d01e8d82e021cb6d0e1350d40eaf9e6866b15
 
 build:
   number: 0
